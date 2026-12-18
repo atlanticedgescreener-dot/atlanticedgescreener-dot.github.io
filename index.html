@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atlantic Edge | Market Intelligence</title>
+<meta name="description" content="Indian market dashboard and rule-based stock screener.">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip" href="#main" data-skip>Skip to content</a>
+<aside id="sidebar">
+  <a class="brand" href="#/dashboard"><img src="assets/icon.svg" alt="" width="38" height="38"><span><strong>ATLANTIC EDGE</strong><small>Market Intelligence</small></span></a>
+  <nav id="nav" aria-label="Main"></nav>
+  <div class="session" id="session"></div>
+</aside>
+<div id="shade" hidden></div>
+<div id="shell">
+  <header id="topbar">
+    <button class="icon" id="menu" aria-label="Open menu" aria-expanded="false"></button>
+    <form id="search" role="search"><input id="searchBox" type="search" list="searchList" placeholder="Search stocks, indices, sectors..." aria-label="Search stocks, indices and sectors" autocomplete="off"><datalist id="searchList"></datalist></form>
+    <div class="tools" id="tools"></div>
+  </header>
+  <div id="banner"></div>
+  <main id="main" tabindex="-1"><p class="empty">Loading market data...</p></main>
+</div>
+<div id="toast" role="status"></div>
+<noscript>This site needs JavaScript.</noscript>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
